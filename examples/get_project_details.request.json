@@ -1,0 +1,6 @@
+{
+  "operation": "get_project_details",
+  "params": {
+    "project_id": "12345"
+  }
+}
